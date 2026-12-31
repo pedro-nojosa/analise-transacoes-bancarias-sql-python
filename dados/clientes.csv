@@ -1,0 +1,31 @@
+id_cliente;nome_cliente;segmento;renda_mensal;cidade
+CLI-001;Ana Souza;Varejo;2800;Sao Paulo
+CLI-002;Carlos Lima;Varejo;3900;Campinas
+CLI-003;Beatriz Rocha;Varejo;3200;Campinas
+CLI-004;Marcos Alves;Varejo;2800;Curitiba
+CLI-005;Fernanda Dias;Varejo;2800;Curitiba
+CLI-006;Rafael Gomes;Varejo;4500;Sao Paulo
+CLI-007;Juliana Melo;Varejo;2800;Sao Paulo
+CLI-008;Lucas Ferreira;Varejo;3200;Campinas
+CLI-009;Camila Santos;Varejo;5100;Curitiba
+CLI-010;Diego Costa;Varejo;2800;Curitiba
+CLI-011;Patricia Oliveira;Varejo;3200;Curitiba
+CLI-012;Bruno Martins;Varejo;4500;Campinas
+CLI-013;Larissa Pereira;Varejo;4500;Curitiba
+CLI-014;Thiago Rodrigues;Varejo;3900;Sao Paulo
+CLI-015;Amanda Ribeiro;Uniclass;9800;Belo Horizonte
+CLI-016;Felipe Carvalho;Uniclass;11500;Rio de Janeiro
+CLI-017;Mariana Almeida;Uniclass;9800;Campinas
+CLI-018;Gustavo Barbosa;Uniclass;11500;Sao Paulo
+CLI-019;Renata Monteiro;Uniclass;8500;Belo Horizonte
+CLI-020;Rodrigo Nunes;Uniclass;8500;Rio de Janeiro
+CLI-021;Vanessa Cardoso;Uniclass;11500;Curitiba
+CLI-022;Eduardo Teixeira;Uniclass;11500;Sao Paulo
+CLI-023;Tatiane Mendes;Uniclass;13200;Curitiba
+CLI-024;Vinicius Castro;Personnalite;21000;Belo Horizonte
+CLI-025;Bianca Freitas;Personnalite;21000;Curitiba
+CLI-026;Henrique Moura;Personnalite;28000;Curitiba
+CLI-027;Priscila Duarte;Personnalite;28000;Curitiba
+CLI-028;Caio Nogueira;Personnalite;24500;Sao Paulo
+CLI-029;Sabrina Pires;Personnalite;21000;Campinas
+CLI-030;Andre Correia;Personnalite;28000;Sao Paulo
